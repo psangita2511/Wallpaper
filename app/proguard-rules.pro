@@ -1,0 +1,2 @@
+-keep class com.example.wallpaperapp.worker.** { *; }
+-keep class androidx.work.** { *; }

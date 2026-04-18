@@ -1,0 +1,114 @@
+[
+    {
+        "merged": "com.example.wallpaperapp-debug-4:/mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "com.example.wallpaperapp-main-6:/mipmap-xhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.example.wallpaperapp-debug-4:/drawable_bg_chip_selected.xml.flat",
+        "source": "com.example.wallpaperapp-main-6:/drawable/bg_chip_selected.xml"
+    },
+    {
+        "merged": "com.example.wallpaperapp-debug-4:/mipmap-mdpi_ic_launcher_round.png.flat",
+        "source": "com.example.wallpaperapp-main-6:/mipmap-mdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.example.wallpaperapp-debug-4:/drawable_bg_badge.xml.flat",
+        "source": "com.example.wallpaperapp-main-6:/drawable/bg_badge.xml"
+    },
+    {
+        "merged": "com.example.wallpaperapp-debug-4:/drawable_bg_button_danger.xml.flat",
+        "source": "com.example.wallpaperapp-main-6:/drawable/bg_button_danger.xml"
+    },
+    {
+        "merged": "com.example.wallpaperapp-debug-4:/mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "com.example.wallpaperapp-main-6:/mipmap-xxxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.example.wallpaperapp-debug-4:/raw_wallpaper_09.jpg.flat",
+        "source": "com.example.wallpaperapp-main-6:/raw/wallpaper_09.jpg"
+    },
+    {
+        "merged": "com.example.wallpaperapp-debug-4:/mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "com.example.wallpaperapp-main-6:/mipmap-xxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.example.wallpaperapp-debug-4:/drawable_dot_inactive.xml.flat",
+        "source": "com.example.wallpaperapp-main-6:/drawable/dot_inactive.xml"
+    },
+    {
+        "merged": "com.example.wallpaperapp-debug-4:/raw_wallpaper_07.jpg.flat",
+        "source": "com.example.wallpaperapp-main-6:/raw/wallpaper_07.jpg"
+    },
+    {
+        "merged": "com.example.wallpaperapp-debug-4:/drawable_dot_active.xml.flat",
+        "source": "com.example.wallpaperapp-main-6:/drawable/dot_active.xml"
+    },
+    {
+        "merged": "com.example.wallpaperapp-debug-4:/raw_wallpaper_02.jpg.flat",
+        "source": "com.example.wallpaperapp-main-6:/raw/wallpaper_02.jpg"
+    },
+    {
+        "merged": "com.example.wallpaperapp-debug-4:/raw_wallpaper_05.jpg.flat",
+        "source": "com.example.wallpaperapp-main-6:/raw/wallpaper_05.jpg"
+    },
+    {
+        "merged": "com.example.wallpaperapp-debug-4:/layout_activity_main.xml.flat",
+        "source": "com.example.wallpaperapp-main-6:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.wallpaperapp-debug-4:/drawable_bg_button_primary.xml.flat",
+        "source": "com.example.wallpaperapp-main-6:/drawable/bg_button_primary.xml"
+    },
+    {
+        "merged": "com.example.wallpaperapp-debug-4:/mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "com.example.wallpaperapp-main-6:/mipmap-xhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.example.wallpaperapp-debug-4:/mipmap-xxhdpi_ic_launcher_round.png.flat",
+        "source": "com.example.wallpaperapp-main-6:/mipmap-xxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.example.wallpaperapp-debug-4:/raw_wallpaper_01.jpg.flat",
+        "source": "com.example.wallpaperapp-main-6:/raw/wallpaper_01.jpg"
+    },
+    {
+        "merged": "com.example.wallpaperapp-debug-4:/mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "com.example.wallpaperapp-main-6:/mipmap-xxxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.example.wallpaperapp-debug-4:/mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "com.example.wallpaperapp-main-6:/mipmap-hdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.example.wallpaperapp-debug-4:/raw_wallpaper_03.jpg.flat",
+        "source": "com.example.wallpaperapp-main-6:/raw/wallpaper_03.jpg"
+    },
+    {
+        "merged": "com.example.wallpaperapp-debug-4:/mipmap-hdpi_ic_launcher.png.flat",
+        "source": "com.example.wallpaperapp-main-6:/mipmap-hdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.example.wallpaperapp-debug-4:/drawable_bg_button_outline.xml.flat",
+        "source": "com.example.wallpaperapp-main-6:/drawable/bg_button_outline.xml"
+    },
+    {
+        "merged": "com.example.wallpaperapp-debug-4:/raw_wallpaper_08.jpg.flat",
+        "source": "com.example.wallpaperapp-main-6:/raw/wallpaper_08.jpg"
+    },
+    {
+        "merged": "com.example.wallpaperapp-debug-4:/raw_wallpaper_10.jpg.flat",
+        "source": "com.example.wallpaperapp-main-6:/raw/wallpaper_10.jpg"
+    },
+    {
+        "merged": "com.example.wallpaperapp-debug-4:/mipmap-mdpi_ic_launcher.png.flat",
+        "source": "com.example.wallpaperapp-main-6:/mipmap-mdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.example.wallpaperapp-debug-4:/raw_wallpaper_04.jpg.flat",
+        "source": "com.example.wallpaperapp-main-6:/raw/wallpaper_04.jpg"
+    },
+    {
+        "merged": "com.example.wallpaperapp-debug-4:/raw_wallpaper_06.jpg.flat",
+        "source": "com.example.wallpaperapp-main-6:/raw/wallpaper_06.jpg"
+    }
+]
